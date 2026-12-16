@@ -4,6 +4,8 @@ Cybersecurity professional specializing in transforming complex technical inform
 
 **Target roles:** Cybersecurity Analyst · SOC Analyst · Security Engineering
 
+🌐 **Personal site:** [chijioke-winder-personal-site](https://muse.ai/s/chijioke-winder-personal-site-xid6vpxjxoxjoxkxs/W02HIN6RsUVvGwdbgv0DqVPiB2TSYaSkhRW848RvvZY) — Cybersecurity | Software Engineering | Artificial Intelligence
+
 ## About
 
 - UMGC M.S. Cybersecurity Technology (expected Dec. 2026) · B.S. Cybersecurity Technology (2025)
