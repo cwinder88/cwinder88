@@ -5,6 +5,7 @@ Cybersecurity professional specializing in transforming complex technical inform
 **Target roles:** Cybersecurity Analyst · SOC Analyst · Security Engineering
 
 🌐 **Personal site:** [chijioke-winder-personal-site](https://muse.ai/s/chijioke-winder-personal-site-xid6vpxjxoxjoxkxs/W02HIN6RsUVvGwdbgv0DqVPiB2TSYaSkhRW848RvvZY) — Cybersecurity | Software Engineering | Artificial Intelligence
+🎉 **2026 Year in Review:** [INC-2026-001](https://muse.ai/s/chijioke-winder-2026-year-in-review-ixo6vq0tsxnsw/ppWj7o5j_uCLVehEjv-nd1Cli3RSS037Dkiy3VlOXFk) — my year as a SOC incident timeline (Handshake AI Skills Studio challenge entry)
 
 ## About
 
