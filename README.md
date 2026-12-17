@@ -1,10 +1,3 @@
-# Jamal Winder
-
-Cybersecurity professional specializing in transforming complex technical information into clear, actionable documentation and automated workflows — bridging technical teams and compliance requirements.
-
-**Target roles:** Cybersecurity Analyst · SOC Analyst · Security Engineering
-
-🌐 **Personal site:** [chijioke-winder-personal-site](https://muse.ai/s/chijioke-winder-personal-site-xid6vpxjxoxjoxkxs/W02HIN6RsUVvGwdbgv0DqVPiB2TSYaSkhRW848RvvZY) — Cybersecurity | Software Engineering | Artificial Intelligence  
 🎉 **2026 Year in Review:** [INC-2026-001](https://muse.ai/s/chijioke-winder-2026-year-in-review-ixo6vq0tsxnsw/ppWj7o5j_uCLVehEjv-nd1Cli3RSS037Dkiy3VlOXFk) — my year as a SOC incident timeline (Handshake AI Skills Studio challenge entry)
 
 ## About
@@ -25,6 +18,7 @@ Cybersecurity professional specializing in transforming complex technical inform
 - **SOC Analyst Workload Simulator** — interactive simulator with sliders and toggles to model analyst utilization and alert backlog: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3962659) · [Gemini version](https://share.gemini.google/IlrgIfrzBJFD)
 - **SOC Analyst Visual Resume** — Grounded Ambassador visual resume: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3963100) · [Live version](https://muse.ai/s/bring-your-resume-to-life-jxt6w71xfxsxiih/Vv7HuVzgngzMsZxLLM8N1OxzrJCTBqKGLBqVEFCIGLI)
 - **2027 Vision Board — First SOC Seat + 88strokes** — made to be felt: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3964610)
+- **What Attackers Actually Exploit — CISA KEV Dashboard** — interactive dashboard built from real CISA Known Exploited Vulnerabilities data (1,850 vulnerabilities), highlighting ransomware-linked flaws with filters for patching priorities: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3964898) · [Live dashboard](https://muse.ai/s/turn-data-into-an-interactive-37818f78-xmxi6wppijxhxgu/YDssF79Qlfrmvx4wBhbdHNHODPecVmR81ltT6hL000Q)
 
 ## Tools & skills
 
