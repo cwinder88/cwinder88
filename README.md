@@ -24,6 +24,7 @@ Cybersecurity professional specializing in transforming complex technical inform
 - **Cloud Security** — AWS/Azure architecture, IAM and HIPAA data protection, Zero Trust lifecycle design, cost optimization
 - **SOC Analyst Workload Simulator** — interactive simulator with sliders and toggles to model analyst utilization and alert backlog: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3962659) · [Gemini version](https://share.gemini.google/IlrgIfrzBJFD)
 - **SOC Analyst Visual Resume** — Grounded Ambassador visual resume: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3963100) · [Live version](https://muse.ai/s/bring-your-resume-to-life-jxt6w71xfxsxiih/Vv7HuVzgngzMsZxLLM8N1OxzrJCTBqKGLBqVEFCIGLI)
+- **2027 Vision Board — First SOC Seat + 88strokes** — made to be felt: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3964610)
 
 ## Tools & skills
 
