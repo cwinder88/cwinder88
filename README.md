@@ -22,6 +22,7 @@ Cybersecurity professional specializing in transforming complex technical inform
 - **FICBANK Penetration Test** — recon, enumeration, web vulnerability discovery, social-engineering credential capture, CWE matrix and risk classification
 - **BioGenX APT Analysis** — Wireshark traffic analysis of C2/exfiltration, kill-chain differentiation, cryptography controls, systems hardening
 - **Cloud Security** — AWS/Azure architecture, IAM and HIPAA data protection, Zero Trust lifecycle design, cost optimization
+- **SOC Analyst Workload Simulator** — interactive simulator with sliders and toggles to model analyst utilization and alert backlog: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3962659) · [Gemini version](https://share.gemini.google/IlrgIfrzBJFD)
 
 ## Tools & skills
 
