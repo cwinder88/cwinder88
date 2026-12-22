@@ -7,7 +7,7 @@
 - Cyber Threat Hunting certification · Cisco CCNA coursework · CompTIA Cloud+ training · AWS Academy labs
 - Currently building AI skills through Merit America's Workplace AI Essentials
 - Based in Parkville, MD
--  TryHackMe: [cwinder88](https://tryhackme.com/p/cwinder88)
+-  TryHackMe: [cwinder88](https://tryhackme.com/p/cwinder88) - 7 rooms completed, 416 points, Level 2
 
 ## Featured work
 
@@ -16,7 +16,7 @@
 - **FICBANK Penetration Test** — recon, enumeration, web vulnerability discovery, social-engineering credential capture, CWE matrix and risk classification
 - **BioGenX APT Analysis** — Wireshark traffic analysis of C2/exfiltration, kill-chain differentiation, cryptography controls, systems hardening
 - **Cloud Security** — AWS/Azure architecture, IAM and HIPAA data protection, Zero Trust lifecycle design, cost optimization
-- **SOC Analyst Workload Simulator** — interactive simulator with sliders and toggles to model analyst utilization and alert backlog: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3962659) · [Gemini version](https://share.gemini.google/IlrgIfrzBJFD)
+- **SOC Analyst Workload Simulator** (Project 12) — interactive simulator with sliders and toggles to model analyst utilization and alert backlog: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3962659) · [Gemini version](https://share.gemini.google/IlrgIfrzBJFD)
 - **SOC Analyst Visual Resume** — Grounded Ambassador visual resume: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3963100) · [Live version](https://muse.ai/s/bring-your-resume-to-life-jxt6w71xfxsxiih/Vv7HuVzgngzMsZxLLM8N1OxzrJCTBqKGLBqVEFCIGLI)
 - **2027 Vision Board — First SOC Seat + 88strokes** — made to be felt: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3964610)
 - **What Attackers Actually Exploit — CISA KEV Dashboard** — interactive dashboard built from real CISA Known Exploited Vulnerabilities data (1,850 vulnerabilities), highlighting ransomware-linked flaws with filters for patching priorities: [Handshake showcase](https://app.joinhandshake.com/ai-showcase/projects/3964898) · [Live dashboard](https://muse.ai/s/turn-data-into-an-interactive-37818f78-xmxi6wppijxhxgu/YDssF79Qlfrmvx4wBhbdHNHODPecVmR81ltT6hL000Q)
