@@ -7,6 +7,7 @@
 - Cyber Threat Hunting certification · Cisco CCNA coursework · CompTIA Cloud+ training · AWS Academy labs
 - Currently building AI skills through Merit America's Workplace AI Essentials
 - Based in Parkville, MD
+-  TryHackMe: [cwinder88](https://tryhackme.com/p/cwinder88)
 
 ## Featured work
 
